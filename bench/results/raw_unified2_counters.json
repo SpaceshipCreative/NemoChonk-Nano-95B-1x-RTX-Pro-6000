@@ -1,0 +1,226 @@
+[
+  {
+    "phase": "c1a",
+    "full": {
+      "gr": 99.03,
+      "sm": 73.17,
+      "issue": 8.94,
+      "tensor": 3.24,
+      "rd": 65.99,
+      "wr": 1.14,
+      "dram": 67.14,
+      "dram_p90": 80.0,
+      "joint90_samples_pct": 1.259,
+      "n": 3256,
+      "coverage": 0.9997
+    },
+    "active_phase": {
+      "gr": 99.99,
+      "sm": 73.85,
+      "issue": 8.95,
+      "tensor": 3.19,
+      "rd": 66.63,
+      "wr": 1.13,
+      "dram": 67.76,
+      "dram_p90": 80.0,
+      "joint90_samples_pct": 1.228,
+      "n": 3176,
+      "coverage": 0.9996
+    },
+    "throughput": 157.19868109266548,
+    "dec_med": 160.8310335772829,
+    "accept": 0.43891402714932126
+  },
+  {
+    "phase": "c1b",
+    "full": {
+      "gr": 98.92,
+      "sm": 73.06,
+      "issue": 8.92,
+      "tensor": 3.24,
+      "rd": 65.92,
+      "wr": 1.15,
+      "dram": 67.07,
+      "dram_p90": 80.0,
+      "joint90_samples_pct": 1.134,
+      "n": 3440,
+      "coverage": 0.9998
+    },
+    "active_phase": {
+      "gr": 99.99,
+      "sm": 73.84,
+      "issue": 8.94,
+      "tensor": 3.2,
+      "rd": 66.61,
+      "wr": 1.14,
+      "dram": 67.74,
+      "dram_p90": 80.0,
+      "joint90_samples_pct": 1.103,
+      "n": 3356,
+      "coverage": 0.9997
+    },
+    "throughput": 148.811951071654,
+    "dec_med": 152.21948437407008,
+    "accept": 0.3977110157367668
+  },
+  {
+    "phase": "c1c",
+    "full": {
+      "gr": 98.92,
+      "sm": 73.08,
+      "issue": 8.94,
+      "tensor": 3.25,
+      "rd": 65.84,
+      "wr": 1.14,
+      "dram": 66.98,
+      "dram_p90": 80.0,
+      "joint90_samples_pct": 1.231,
+      "n": 3250,
+      "coverage": 0.9998
+    },
+    "active_phase": {
+      "gr": 99.99,
+      "sm": 73.86,
+      "issue": 8.97,
+      "tensor": 3.21,
+      "rd": 66.53,
+      "wr": 1.13,
+      "dram": 67.66,
+      "dram_p90": 80.0,
+      "joint90_samples_pct": 1.233,
+      "n": 3163,
+      "coverage": 0.9997
+    },
+    "throughput": 157.50928946189129,
+    "dec_med": 161.51129411097935,
+    "accept": 0.44545454545454544
+  },
+  {
+    "phase": "c4",
+    "full": {
+      "gr": 98.41,
+      "sm": 74.57,
+      "issue": 11.54,
+      "tensor": 10.62,
+      "rd": 62.94,
+      "wr": 2.48,
+      "dram": 65.42,
+      "dram_p90": 79.0,
+      "joint90_samples_pct": 0.282,
+      "n": 4965,
+      "coverage": 0.9998
+    },
+    "active_phase": {
+      "gr": 100.0,
+      "sm": 75.87,
+      "issue": 11.73,
+      "tensor": 11.0,
+      "rd": 63.88,
+      "wr": 2.52,
+      "dram": 66.4,
+      "dram_p90": 79.0,
+      "joint90_samples_pct": 0.221,
+      "n": 4529,
+      "coverage": 0.9998
+    },
+    "throughput": 412.3927269334794,
+    "dec_med": 110.43034274019197,
+    "accept": 0.3767361111111111
+  },
+  {
+    "phase": "c16",
+    "full": {
+      "gr": 98.26,
+      "sm": 79.98,
+      "issue": 18.25,
+      "tensor": 19.52,
+      "rd": 56.3,
+      "wr": 5.08,
+      "dram": 61.38,
+      "dram_p90": 70.0,
+      "joint90_samples_pct": 0.0,
+      "n": 7529,
+      "coverage": 0.9999
+    },
+    "active_phase": {
+      "gr": 99.99,
+      "sm": 81.5,
+      "issue": 19.01,
+      "tensor": 20.25,
+      "rd": 57.1,
+      "wr": 5.27,
+      "dram": 62.36,
+      "dram_p90": 70.0,
+      "joint90_samples_pct": 0.0,
+      "n": 6072,
+      "coverage": 0.9997
+    },
+    "throughput": 1087.9493478433683,
+    "dec_med": 74.1657769384758,
+    "accept": 0.4066142586066685
+  },
+  {
+    "phase": "c32",
+    "full": {
+      "gr": 98.88,
+      "sm": 86.68,
+      "issue": 23.9,
+      "tensor": 28.82,
+      "rd": 49.53,
+      "wr": 7.77,
+      "dram": 57.31,
+      "dram_p90": 66.0,
+      "joint90_samples_pct": 0.01,
+      "n": 10043,
+      "coverage": 0.9999
+    },
+    "active_phase": {
+      "gr": 99.99,
+      "sm": 88.09,
+      "issue": 25.01,
+      "tensor": 29.73,
+      "rd": 49.72,
+      "wr": 8.08,
+      "dram": 57.79,
+      "dram_p90": 66.0,
+      "joint90_samples_pct": 0.0,
+      "n": 8256,
+      "coverage": 0.9999
+    },
+    "throughput": 1631.1767209598174,
+    "dec_med": 55.5452833018886,
+    "accept": 0.42382207425902807
+  },
+  {
+    "phase": "pf65k",
+    "full": {
+      "gr": 92.07,
+      "sm": 86.23,
+      "issue": 17.2,
+      "tensor": 47.7,
+      "rd": 16.07,
+      "wr": 12.44,
+      "dram": 28.51,
+      "dram_p90": 61.0,
+      "joint90_samples_pct": 0.017,
+      "n": 5887,
+      "coverage": 0.9998
+    },
+    "active_phase": {
+      "gr": 92.07,
+      "sm": 86.23,
+      "issue": 17.2,
+      "tensor": 47.7,
+      "rd": 16.07,
+      "wr": 12.44,
+      "dram": 28.51,
+      "dram_p90": 61.0,
+      "joint90_samples_pct": 0.017,
+      "n": 5887,
+      "coverage": 0.9998
+    },
+    "throughput": 11134.500326453552,
+    "dec_med": 0.0,
+    "accept": 0.0
+  }
+]

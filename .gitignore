@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.cubin
+.cache/
+*.log
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+.DS_Store
+profiles/
+thermal/
+bench/results/out.json

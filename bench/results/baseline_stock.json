@@ -1,0 +1,247 @@
+{
+  "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "base": "http://127.0.0.1:30000",
+  "timestamp_utc": "2026-12-19T03:47:07Z",
+  "args": {
+    "reps": 3,
+    "lat_in": [
+      128,
+      1024,
+      4096,
+      8192
+    ],
+    "lat_out": [
+      128
+    ],
+    "prefill": [
+      4096,
+      8192,
+      16384,
+      32768,
+      65536,
+      131072,
+      240000
+    ],
+    "conc": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "conc_prompt_len": 512,
+    "conc_out_len": 256,
+    "max_model_len": 262144,
+    "seed": 1234,
+    "out": "/opt/nemochonk/results/baseline.json",
+    "skip": []
+  },
+  "server_models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "object": "model",
+        "created": 1797652027,
+        "owned_by": "vllm",
+        "root": "/model",
+        "parent": null,
+        "max_model_len": 262144,
+        "permission": [
+          {
+            "id": "modelperm-98a6956dda792502",
+            "object": "model_permission",
+            "created": 1797652027,
+            "allow_create_engine": false,
+            "allow_sampling": true,
+            "allow_logprobs": true,
+            "allow_search_indices": false,
+            "allow_view": true,
+            "allow_fine_tuning": false,
+            "organization": "*",
+            "group": null,
+            "is_blocking": false
+          }
+        ]
+      }
+    ]
+  },
+  "spec_metrics_before": {
+    "vllm:spec_decode_num_drafts_total": 847.0,
+    "vllm:spec_decode_num_draft_tokens_total": 2541.0,
+    "vllm:spec_decode_num_accepted_tokens_total": 749.0,
+    "vllm:spec_decode_num_verified_tokens_total": 2541.0,
+    "accepted_pos_0": 481.0,
+    "accepted_pos_1": 187.0,
+    "accepted_pos_2": 81.0,
+    "vllm:prompt_tokens_total": 1339912.0,
+    "vllm:generation_tokens_total": 1622.0,
+    "vllm:request_success_total": 0.0,
+    "acceptance_rate": 0.8843,
+    "mean_accepted_per_draft": 0.884
+  },
+  "latency": [
+    {
+      "input_tokens": 128,
+      "output_tokens": 128,
+      "ttft_ms_median": 67.15,
+      "ttft_ms_min": 61.0,
+      "prefill_tps_median": 1906.2,
+      "tpot_ms_median": 11.401,
+      "decode_tps_median": 87.71,
+      "total_s_median": 1.509
+    },
+    {
+      "input_tokens": 1022,
+      "output_tokens": 128,
+      "ttft_ms_median": 153.39,
+      "ttft_ms_min": 152.08,
+      "prefill_tps_median": 6662.8,
+      "tpot_ms_median": 11.949,
+      "decode_tps_median": 83.69,
+      "total_s_median": 1.671
+    },
+    {
+      "input_tokens": 4094,
+      "output_tokens": 128,
+      "ttft_ms_median": 498.13,
+      "ttft_ms_min": 496.11,
+      "prefill_tps_median": 8218.7,
+      "tpot_ms_median": 9.577,
+      "decode_tps_median": 104.41,
+      "total_s_median": 1.715
+    },
+    {
+      "input_tokens": 8179,
+      "output_tokens": 128,
+      "ttft_ms_median": 958.82,
+      "ttft_ms_min": 956.94,
+      "prefill_tps_median": 8530.3,
+      "tpot_ms_median": 11.999,
+      "decode_tps_median": 83.34,
+      "total_s_median": 2.483
+    }
+  ],
+  "prefill": [
+    {
+      "input_tokens": 4097,
+      "ttft_ms_median": 480.66,
+      "ttft_ms_min": 474.76,
+      "prefill_tps_median": 8523.7,
+      "prefill_tps_max": 8629.6
+    },
+    {
+      "input_tokens": 8192,
+      "ttft_ms_median": 947.14,
+      "ttft_ms_min": 943.16,
+      "prefill_tps_median": 8649.2,
+      "prefill_tps_max": 8685.7
+    },
+    {
+      "input_tokens": 16409,
+      "ttft_ms_median": 1914.85,
+      "ttft_ms_min": 1910.75,
+      "prefill_tps_median": 8569.3,
+      "prefill_tps_max": 8587.7
+    },
+    {
+      "input_tokens": 32720,
+      "ttft_ms_median": 3916.55,
+      "ttft_ms_min": 3916.24,
+      "prefill_tps_median": 8354.3,
+      "prefill_tps_max": 8355.0
+    },
+    {
+      "input_tokens": 65491,
+      "ttft_ms_median": 7973.86,
+      "ttft_ms_min": 7965.64,
+      "prefill_tps_median": 8213.2,
+      "prefill_tps_max": 8221.7
+    },
+    {
+      "input_tokens": 130862,
+      "ttft_ms_median": 16962.63,
+      "ttft_ms_min": 16959.99,
+      "prefill_tps_median": 7714.7,
+      "prefill_tps_max": 7715.9
+    },
+    {
+      "input_tokens": 239598,
+      "ttft_ms_median": 34674.53,
+      "ttft_ms_min": 34664.48,
+      "prefill_tps_median": 6909.9,
+      "prefill_tps_max": 6911.9
+    }
+  ],
+  "decode_concurrency": [
+    {
+      "concurrency": 1,
+      "ok_requests": 1,
+      "wall_s": 2.389,
+      "aggregate_decode_tps": 107.1,
+      "per_request_decode_tps_median": 114.43,
+      "ttft_ms_median": 151.5,
+      "total_out_tokens": 256
+    },
+    {
+      "concurrency": 2,
+      "ok_requests": 2,
+      "wall_s": 5.718,
+      "aggregate_decode_tps": 89.5,
+      "per_request_decode_tps_median": 48.06,
+      "ttft_ms_median": 296.5,
+      "total_out_tokens": 512
+    },
+    {
+      "concurrency": 4,
+      "ok_requests": 4,
+      "wall_s": 3.996,
+      "aggregate_decode_tps": 256.2,
+      "per_request_decode_tps_median": 72.38,
+      "ttft_ms_median": 344.3,
+      "total_out_tokens": 1024
+    },
+    {
+      "concurrency": 8,
+      "ok_requests": 8,
+      "wall_s": 4.73,
+      "aggregate_decode_tps": 433.0,
+      "per_request_decode_tps_median": 64.28,
+      "ttft_ms_median": 660.8,
+      "total_out_tokens": 2048
+    },
+    {
+      "concurrency": 16,
+      "ok_requests": 16,
+      "wall_s": 5.972,
+      "aggregate_decode_tps": 685.9,
+      "per_request_decode_tps_median": 54.49,
+      "ttft_ms_median": 1025.7,
+      "total_out_tokens": 4096
+    },
+    {
+      "concurrency": 32,
+      "ok_requests": 32,
+      "wall_s": 8.615,
+      "aggregate_decode_tps": 950.9,
+      "per_request_decode_tps_median": 40.39,
+      "ttft_ms_median": 1911.2,
+      "total_out_tokens": 8192
+    }
+  ],
+  "spec_metrics_after": {
+    "vllm:spec_decode_num_drafts_total": 10420.0,
+    "vllm:spec_decode_num_draft_tokens_total": 31260.0,
+    "vllm:spec_decode_num_accepted_tokens_total": 8820.0,
+    "vllm:spec_decode_num_verified_tokens_total": 31260.0,
+    "accepted_pos_0": 5835.0,
+    "accepted_pos_1": 2169.0,
+    "accepted_pos_2": 816.0,
+    "vllm:prompt_tokens_total": 2905789.0,
+    "vllm:generation_tokens_total": 19307.0,
+    "vllm:request_success_total": 0.0,
+    "acceptance_rate": 0.8464,
+    "mean_accepted_per_draft": 0.846
+  }
+}

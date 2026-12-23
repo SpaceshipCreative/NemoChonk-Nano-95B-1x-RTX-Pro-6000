@@ -1,0 +1,49 @@
+[
+  {
+    "test": "ledger-1700",
+    "ok": true,
+    "input": 24070,
+    "out": 111,
+    "cached": 0,
+    "end": "stop",
+    "elapsed": 5.473,
+    "detail": {
+      "actual": "[\"pear-530734\",\"gum-437666\",\"gum-904918\"]",
+      "expected": [
+        "pear-530734",
+        "gum-437666",
+        "gum-904918"
+      ]
+    }
+  },
+  {
+    "test": "ledger-5600",
+    "ok": true,
+    "input": 79025,
+    "out": 89,
+    "cached": 0,
+    "end": "stop",
+    "elapsed": 7.065,
+    "detail": {
+      "actual": "[\"oak-442334\",\"oak-680767\",\"spruce-189729\"]",
+      "expected": [
+        "oak-442334",
+        "oak-680767",
+        "spruce-189729"
+      ]
+    }
+  },
+  {
+    "test": "tool",
+    "ok": true,
+    "input": 125,
+    "out": 55,
+    "cached": 0,
+    "end": "tool_calls",
+    "elapsed": 0.371,
+    "detail": {
+      "name": "lookup_shipment",
+      "arguments": "{\"depot\": \"maple-381\", \"shipment\": 470119}"
+    }
+  }
+]

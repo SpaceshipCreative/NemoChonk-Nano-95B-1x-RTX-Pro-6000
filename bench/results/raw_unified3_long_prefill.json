@@ -1,0 +1,65 @@
+[
+  {
+    "target": 65536,
+    "reps": [
+      {
+        "prompt_tokens": 65538,
+        "cached": 0,
+        "ttft_s": 5.213,
+        "tps": 12571.8,
+        "rep": 0
+      },
+      {
+        "prompt_tokens": 65538,
+        "cached": 0,
+        "ttft_s": 5.218,
+        "tps": 12560.9,
+        "rep": 1
+      }
+    ],
+    "ttft_s_med": 5.216,
+    "tps_med": 12566.3
+  },
+  {
+    "target": 131072,
+    "reps": [
+      {
+        "prompt_tokens": 131078,
+        "cached": 0,
+        "ttft_s": 10.909,
+        "tps": 12015.2,
+        "rep": 0
+      },
+      {
+        "prompt_tokens": 131078,
+        "cached": 0,
+        "ttft_s": 10.957,
+        "tps": 11963.3,
+        "rep": 1
+      }
+    ],
+    "ttft_s_med": 10.933,
+    "tps_med": 11989.2
+  },
+  {
+    "target": 240000,
+    "reps": [
+      {
+        "prompt_tokens": 240018,
+        "cached": 0,
+        "ttft_s": 22.403,
+        "tps": 10713.8,
+        "rep": 0
+      },
+      {
+        "prompt_tokens": 240018,
+        "cached": 0,
+        "ttft_s": 21.479,
+        "tps": 11174.7,
+        "rep": 1
+      }
+    ],
+    "ttft_s_med": 21.941,
+    "tps_med": 10944.2
+  }
+]

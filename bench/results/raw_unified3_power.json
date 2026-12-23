@@ -1,0 +1,86 @@
+[
+  {
+    "phase": "c1a",
+    "n": 30,
+    "W": 266.2,
+    "temp": 63.4,
+    "SM_MHz": 1863.8,
+    "MEM_MHz": 13365.0,
+    "power_limited_pct": 100,
+    "thermal_samples": 0,
+    "throughput": 158.2,
+    "cached": 0
+  },
+  {
+    "phase": "c1b",
+    "n": 29,
+    "W": 272.0,
+    "temp": 64.5,
+    "SM_MHz": 1888.3,
+    "MEM_MHz": 13365.0,
+    "power_limited_pct": 93.1,
+    "thermal_samples": 0,
+    "throughput": 166.9,
+    "cached": 0
+  },
+  {
+    "phase": "c1c",
+    "n": 32,
+    "W": 271.2,
+    "temp": 65.4,
+    "SM_MHz": 1880.7,
+    "MEM_MHz": 13365.0,
+    "power_limited_pct": 93.8,
+    "thermal_samples": 0,
+    "throughput": 153.5,
+    "cached": 0
+  },
+  {
+    "phase": "c4",
+    "n": 43,
+    "W": 271.7,
+    "temp": 66.7,
+    "SM_MHz": 1794.1,
+    "MEM_MHz": 13365.0,
+    "power_limited_pct": 95.3,
+    "thermal_samples": 0,
+    "throughput": 427.2,
+    "cached": 0
+  },
+  {
+    "phase": "c16",
+    "n": 58,
+    "W": 275.7,
+    "temp": 68.0,
+    "SM_MHz": 1595.3,
+    "MEM_MHz": 13365.0,
+    "power_limited_pct": 98.3,
+    "thermal_samples": 0,
+    "throughput": 1101.5,
+    "cached": 0
+  },
+  {
+    "phase": "c32",
+    "n": 79,
+    "W": 276.8,
+    "temp": 69.3,
+    "SM_MHz": 1458.8,
+    "MEM_MHz": 13365.0,
+    "power_limited_pct": 100,
+    "thermal_samples": 0,
+    "throughput": 1684.0,
+    "cached": 0
+  },
+  {
+    "phase": "pf65k",
+    "n": 54,
+    "W": 276.2,
+    "temp": 71.5,
+    "SM_MHz": 1569.1,
+    "MEM_MHz": 13365.0,
+    "power_limited_pct": 100,
+    "thermal_samples": 0,
+    "throughput": 11891.7,
+    "cached": 0
+  }
+]
