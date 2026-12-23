@@ -16,10 +16,14 @@ FROM ${BASE_IMAGE} AS vllm-base
 RUN python3 -m pip install --no-cache-dir --upgrade --pre \
       --extra-index-url https://wheels.vllm.ai/ca8a384c54e9f6dd680e9c79d8026667dd28de05/cu132 \
       "vllm==0.36.0rc1.dev386+gca8a384c5" \
-      "mistral-common[image]>=2.0.0rc1" \
+      "mistral-common[image]==2.0.0rc1" \
     && python3 -c "import vllm, mistral_common, humming; from vllm.models.mistral.mistral_large5.nvidia.sparse_mqa import MistralSparseMQABackend; print('VERIFIED:', vllm.__version__, 'mistral_common:', mistral_common.__version__)"
 
-FROM ${VLLM_BASE} AS final
+FROM ${VLLM_BASE} AS stock
+# Check the fast (local VLLM_BASE) path as well as a fresh install.
+RUN python3 -c "from importlib.metadata import version; assert version('vllm') == '0.36.0rc1.dev386+gca8a384c5' and version('mistral-common') == '2.0.0rc1'"
+
+FROM stock AS final
 
 ENV TORCH_EXTENSIONS_DIR=/opt/vllm-moet/torch_extensions \
     VLLM_MOET_VMM_COMPRESS_SO=/opt/vllm-moet/dsv41_sm120/moe_l2/libvmm_comp_alloc_sm120.so \
@@ -61,7 +65,7 @@ RUN /usr/local/cuda/bin/nvcc -shared -Xcompiler -fPIC \
       /opt/vllm-moet/nemochonk_sm120/opt3/sm120_opt3_kernels.cu \
       -o /opt/vllm-moet/nemochonk_sm120/opt3/libsm120_opt3.so
 
-# --- 2. Sequential SHA256-Locked Native-Weight vLLM Patches ---
+# --- 2. Sequential guarded Native-Weight vLLM Patches ---
 # Stage 1: Native BF16 dense weights + packed MXFP4 routed weights (no extra quantization)
 COPY patches/01_native_bf16/retain_bf16.py /opt/nemo_native/retain_bf16.py
 RUN python3 /opt/nemo_native/retain_bf16.py \

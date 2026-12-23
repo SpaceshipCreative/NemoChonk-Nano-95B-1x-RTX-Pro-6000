@@ -12,3 +12,5 @@ __pycache__/
 profiles/
 thermal/
 bench/results/out.json
+bench/results/my_*.json
+.ruff_cache/
